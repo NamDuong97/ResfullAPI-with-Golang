@@ -1,0 +1,92 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.exe.stackdump
+
+# Go build
+/bin/
+/build/
+/dist/
+/tmp/
+
+# Go modules
+vendor/
+
+# Coverage
+coverage.out
+coverage.html
+*.coverprofile
+
+# Logs
+*.log
+logs/
+*.pid
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains
+*.iml
+
+# Delve debugger
+/debug
+
+# Air live reload
+.air/
+tmp/
+
+# Gin compiled binary
+/gin-bin
+
+# Docker
+docker-compose.override.yml
+
+# Test cache
+.cache/
+
+# Generated files
+*.sql~
+*.bak
+
+# Swagger generated docs (nếu generate tự động)
+docs/swagger.json
+docs/swagger.yaml
+
+# Local config
+config.local.yaml
+config.local.yml
+config.dev.yaml
+config.dev.yml
+
+# Certificates / keys
+*.pem
+*.key
+*.crt
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node modules (nếu có frontend/admin)
+node_modules/
+
+# Mac/Linux hidden files
+._*
